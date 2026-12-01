@@ -158,7 +158,7 @@ tfoot td{font-weight:bold;background:var(--ok);position:sticky;bottom:0}
       <p class="sub" id="agWaitSub">Akun kamu sudah terdaftar dan sedang ditinjau. Halaman ini otomatis lanjut begitu disetujui.</p>
       <button class="goog" id="agLogout" style="margin-top:6px">Keluar</button>
     </div>
-    <div class="ft2">Rekap Komisi Dokter &middot; Copyright &copy; 2026 by Dims</div>
+    <div class="ft2">Rekap Komisi Dokter &middot; Copyright &copy; 2026 by Dimas Reza</div>
   </div>
 </div>
 <div id="appRoot" hidden>
@@ -178,7 +178,7 @@ tfoot td{font-weight:bold;background:var(--ok);position:sticky;bottom:0}
     <p id="spP">Mending ngopi dulu yuk. Data mentahnya nanti juga selesai sendiri kok.</p>
     <button class="pay" id="spBtn">☕ Oke, Ngopi Dulu</button>
     <button class="skip" id="spSkip">lanjut aja, sudah ngopi</button>
-    <div class="ft2">Rekap Komisi Dokter &middot; Copyright &copy; 2026 by Dims</div>
+    <div class="ft2">Rekap Komisi Dokter &middot; Copyright &copy; 2026 by Dimas Reza</div>
   </div>
 </div>
 <header>
@@ -216,7 +216,7 @@ tfoot td{font-weight:bold;background:var(--ok);position:sticky;bottom:0}
     </section>
   </div>
 </main>
-<footer class="ft">Copyright &copy; 2026 by Dims</footer>
+<footer class="ft">Copyright &copy; 2026 by Dimas Reza</footer>
 <div id="ox" class="mod" hidden><div class="box" style="text-align:left;width:min(740px,94vw);max-height:88vh;overflow:auto">
   <b id="oxT" style="font-size:16px"></b>
   <p class="s" style="margin:10px 0 2px">Kolom yang ditampilkan</p><div class="opts" id="oxC"></div>
@@ -587,7 +587,7 @@ function pdfFooter(doc,label){
   const N=doc.getNumberOfPages(),W=doc.internal.pageSize.getWidth(),H=doc.internal.pageSize.getHeight();
   for(let p=1;p<=N;p++){doc.setPage(p);doc.setFont('helvetica','normal');doc.setFontSize(8);doc.setTextColor(120);
     doc.setDrawColor(...GR);doc.setLineWidth(.5);doc.line(32,H-28,W-32,H-28);
-    doc.text(label,32,H-16);doc.text('Copyright \u00A9 2026 by Dims',W/2,H-16,{align:'center'});doc.text('Halaman '+p+' dari '+N,W-32,H-16,{align:'right'})}
+    doc.text(label,32,H-16);doc.text('Copyright \u00A9 2026 by Dimas Reza',W/2,H-16,{align:'center'});doc.text('Halaman '+p+' dari '+N,W-32,H-16,{align:'right'})}
 }
 const TS={styles:{font:'helvetica',fontSize:7.5,cellPadding:3,lineColor:GR,lineWidth:.4,textColor:20,valign:'middle'},
   headStyles:{fillColor:YEL,textColor:0,fontStyle:'bold',halign:'center'},footStyles:{fillColor:PALE,textColor:0,fontStyle:'bold'},
